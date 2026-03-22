@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duy's</title>
+</head>
+<body>
+    <form action="https://www.google.com/" method="POST">
+        <label for="name">Họ và tên:</label>
+        <input type="text" name="name" id="name">
+        <br/>
+
+        <label for="date">Ngày sinh:</label>
+        <input type="date" name="date" id="date">
+        <br/>
+
+        <label for="gioitinh">Giới tính:</label>
+        <label><input type="radio" id= "nam" name="gioitinh" value="nam">Nam</label>
+        <label><input type="radio" id= "nu" name="gioitinh" value="nu">Nữ </label>
+        <br/>
+
+        <label for="sdt">Số điện thoại:</label>
+        <input type="tel" name="sdt" id="sdt" pattern="[0]{1}[0-9]{2}[0-9]{3}[0-9]{4}">
+        <br/>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email">
+        <br/>
+
+        <label for="cty">Tên công ty</label>
+        <input type="text" name="cty" id="cty">
+        <br/>
+
+        <label for="vaitro">Vai trò trong công ty:</label>
+        <select name="vaitro" id="vaitro" >
+            <option value="giamdoc">Giám đốc điều hành (CEO)</option>
+            <option value="nhanvien">Nhân viên</option>
+        </select>
+        <br/>
+
+        <label for="quymo">Quy mô công ty:</label>
+        <select name="quymo" id="quymo" >
+            <option value="ctynho">Doanh nghiệp nhỏ</option>
+            <option value="ctylon">Doanh nghiệp lớn</option>
+        </select>
+        <br/>
+
+        <label for="nganhnghe">Ngành nghề công ty:</label>
+        <input type="text" name="nganhnghe" id="nganhnghe">
+        <br/>
+
+        <label for="lydo">Lý do tham gia câu lạc bộ:</label>
+        <textarea name="lydo" id="lydo" rows="2"></textarea>
+        <br/>
+
+        <label for="kinhnghiem">Kinh nghiệm lãnh đạo:</label>
+        <textarea name="kinhnghiem" id="kinhnghiem" rows="2"></textarea>
+        <br/>
+
+        <label for="muctieu">Mục tiêu khi tham gia câu lạc bộ:</label>
+        <textarea name="muctieu" id="mụctieu" rows="2"></textarea>
+        <br/>
+
+        <label for="chuongtrinh">Chương trình sự kiện mong muốn tham gia:</label>
+        <label><input type="checkbox" id="net" name="chuongtrinh" value="net">Networking</label>
+        <label><input type="checkbox" id="work" name="chuongtrinh" value="work">workshops </label>
+        <label><input type="checkbox" id="hoithao" name="chuonhtrinh" value="hoithao">Hội thảo </label>
+        <br/>
+
+        <label for="dangky">Đăng ký nhận bản tin:</label>
+        <label><input type="checkbox" id="co" name="dangky" value="emai">Có</label>
+        <br/>
+        <button>Đăng ký hội viên</button>
+    </form>
+</body>
+</html>

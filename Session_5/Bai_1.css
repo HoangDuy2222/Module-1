@@ -1,0 +1,12 @@
+h1{
+   
+    color: red;
+    background-color: rgb(123, 133, 19);
+    transform: scale(50px);
+}
+*{
+    font-family: "Bitcount Grid Double Ink", system-ui;
+}
+@media(max-width){
+
+}

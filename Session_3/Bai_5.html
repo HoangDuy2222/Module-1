@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duy's</title>
+</head>
+<body>
+    <form action="https://www.google.com/" method="POST">
+        <label for="name">Họ và tên:</label>
+        <input type="text" name="name" id="name">
+        <br/>
+
+        <label for="date">Ngày sinh:</label>
+        <input type="date" name="date" id="date">
+        <br/>
+
+        <label for="gioitinh">Giới tính:</label>
+        <label><input type="radio" id= "nam" name="gioitinh" value="nam">Nam</label>
+        <label><input type="radio" id= "nu" name="gioitinh" value="nu">Nữ </label>
+        <br/>
+
+        <label for="sdt">Số điện thoại:</label>
+        <input type="tel" name="sdt" id="sdt" pattern="[0]{1}[0-9]{2}[0-9]{3}[0-9]{4}">
+        <br/>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email">
+        <br/>
+
+        <label for="diachi">Địa chỉ:</label>
+        <textarea name="diachi" id="diachi" rows="2"></textarea>
+        <br/>
+
+        <label for="vaitro">Vai trò trong nhóm:</label>
+        <select name="vaitro" id="vaitro" >
+            <option value="thanhvien">Thành viên</option>
+            <option value="truongnhom">Trưởng nhóm</option>
+        </select>
+        <br/>
+
+        <label for="sothich">Sở thích:</label>
+        <input type="text" name="sothich" id="sothich">
+        <br/>
+
+        <label for="kynang">Kỹ năng:</label>
+        <textarea name="kynang" id="kynang" rows="2"></textarea>
+        <br/>
+
+        <label for="thoigian">Thời gian rảnh:</label>
+        <label><input type="checkbox" id="sang" name="thoigian" value="sang">Chiều</label>
+        <label><input type="checkbox" id="chieu" name="thoigian" value="chieu">Chiều </label>
+        <label><input type="checkbox" id="toi" name="thoigian" value="toi">Tối </label>
+
+        <br/>
+    
+        <label for="lydo">Lý do tham gia nhóm:</label>
+        <textarea name="lydo" id="lydo" rows="2"></textarea>
+        <br/>
+
+        <label for="mau">Màu yêu thích:</label>
+        <input type="color" name="mau" id="mau">
+        <br/>
+
+        <label for="dangky">Đăng ký nhận bản tin:</label>
+        <label><input type="checkbox" id="co" name="dangky" value="emai">Có</label>
+        <br/>
+
+
+        <label for="thongbao">Nhận thông báo qua:</label>
+        <label><input type="radio" id="email" name="thongbao" value="email">Email</label>
+        <label><input type="radio" id="sms" name="thongbao" value="sms">SMS </label>
+        <br/>
+
+        <button>Gửi thông tin</button>
+    </form>
+</body>
+</html>

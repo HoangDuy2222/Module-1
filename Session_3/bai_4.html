@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duy's</title>
+</head>
+<body>
+    <form action="" method="POST">
+        <label for="name">Họ và tên:</label>
+        <input type="text" name="name" id="name">
+        <br/>
+
+        <label for="date">Ngày sinh:</label>
+        <input type="date" name="date" id="date">
+        <br/>
+
+        <label for="gioitinh">Giới tính:</label>
+        <label><input type="radio" name="gioitinh" value="nam">Nam</label>
+        <label><input type="radio" name="gioitinh" value="nu">Nữ </label>
+        <br/>
+
+        <label for="cccd">Số căn cước công dân:</label>
+        <input type="number" name="cccd" id="cccd">
+        <br/>
+
+        <label for="ngaycap">Ngày cấp:</label>
+        <input type="date" name="ngaycap" id="ngaycap">
+        <br/>
+
+        <label for="noicap">Nơi cấp:</label>
+        <input type="text" name="noicap" id="noicap">
+        <br/>
+
+        <label for="sdt">Số điện thoại:</label>
+        <input type="tel" name="sdt" id="sdt" pattern="[0]{1}[0-9]{2}[0-9]{3}[0-9]{4}">
+        <br/>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email">
+        <br/>
+
+        <label for="diachidthuognchu">Địa chỉ thường chú:</label>
+        <textarea name="diachithuongchu" id="diachithuongchu" rows="2"></textarea>
+        <br/>
+        
+        <label for="diachitamchu">Địa chỉ tạm chú:</label>
+        <textarea name="diachitamchu" id="diachitamchu" rows="2"></textarea>
+        <br/>
+
+        <label for="loaicccd">Loại căn cước công dân:</label>
+        <label><input type="radio" name="loaicccd" value="cccdmoi">Căn cước công dân mới</label>
+        <label><input type="radio" name="loaicccd" value="cccdcu">Căn cước công dân cũ </label>
+        <br/>
+       
+        <label for="dantoc">Dân tộc:</label>
+        <input type="text" name="dantoc" id="dantoc">
+        <br/>
+
+        <label for="tongiao">Tôn giáo:</label>
+        <input type="text" name="tongiao" id="tongiao">
+        <br/>
+
+        <label for="quoctich">Quốc tịch:</label>
+        <input type="text" name="quoctich" id="quoctich" value="Việt Nam">
+        <br/>
+
+        <label for="chame">Họ tên cha/mẹ:</label>
+        <input type="text" name="chame" id="chame">
+        <br/>
+
+        <label for="cccdchame">Số CMND/CCCD của cha/mẹ:</label>
+        <input type="number" name="cccdchame" id="cccdchame">
+        <br/>
+
+        <label for="tinh">Tỉnh/Thành Phố:</label>
+        <select name="tinh" id="tinh" >
+            <option value="" disabled selected hidden>Chọn Tỉnh/Thành Phố</option>
+            <option value="bacgiang">Bắc Giang</option>
+            <option value="hanoi">Hà Nội</option>
+        </select>
+        <br/>
+
+        <button>Gửi thông tin</button>
+    </form>
+</body>
+</html>

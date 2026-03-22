@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duy's</title>
+</head>
+<body>
+    <h1>Form Đặt Mua Tài Liệu lập Trình </h1>
+    <form action="" method="POST">
+        <label for="name">Họ và tên:</label>
+        <input type="text" name="name" id="name">
+        <br/>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email">
+        <br/>
+
+        <label for="date">Ngày sinh:</label>
+        <input type="date" name="date" id="date">
+        <br/>
+
+        <label for="gioitinh">Giới tính:</label>
+         <label><input type="radio" name="gioitinh" value="nam">Nam</label>
+        <label><input type="radio" name="gioitinh" value="nu">Nữ </label>
+        <br/>
+
+        <label for="sdt">Số điện thoại:</label>
+        <input type="tel" name="sdt" id="sdt" pattern="[0]{1}[0-9]{2}[0-9]{3}[0-9]{4}">
+        <br/>
+
+        <label for="chuyennganh">Chuyên ngành:</label>
+        <input type="text" name="chuyennganh" id="chuyennganh">
+        <br/>
+
+        <label for="nam">Năm nhập học:</label>
+        <input type="number" name="nam" id="nam" min="1900" max="2026">
+        <br/>
+
+        <label for="gpa">Điểm GPA:</label>
+        <input type="number" name="gpa" id="gpa" min="0" max="4" step="0.1">
+        <br/>
+
+        <label for="diachi">Địa chỉ:</label>
+        <textarea name="diachi" id="diachi" rows="2"></textarea>
+        <br/>
+
+        <label for="lop">Lớp học:</label>
+        <select name="lop" id="lop">
+            <option value="lop2">Lớp 1</option>
+            <option value="lop2">Lớp 2</option>
+        </select>
+        <br/>
+
+        <label for="datetime">Ngày đăng ký học:</label>
+        <input type="datetime-local" name="datetime" id="datetime">
+        <br/>
+
+        <button>Gửi thông tin</button>
+    </form>
+</body>
+</html>
